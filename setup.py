@@ -4,6 +4,11 @@
 from setuptools import setup
 from os import path
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 
 UTILS_CV = "utils_cv"  # Utility folder name
 README = path.join(UTILS_CV, "README.md")
